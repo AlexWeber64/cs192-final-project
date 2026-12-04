@@ -1,0 +1,16 @@
+[
+  {
+    "role": "admin",
+    "user_id": "user-admin001",
+    "username": "admin",
+    "email": "admin@eshop.example",
+    "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+  },
+  {
+    "role": "customer",
+    "user_id": "user-35ef142b",
+    "username": "alice",
+    "email": "alice@example.com",
+    "password_hash": "4e40e8ffe0ee32fa53e139147ed559229a5930f89c2204706fc174beb36210b3"
+  }
+]

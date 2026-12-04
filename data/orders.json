@@ -1,0 +1,22 @@
+[
+  {
+    "order_id": "order-9ce4d381",
+    "customer_id": "user-35ef142b",
+    "items": [
+      {
+        "product_id": "prod-e002",
+        "name": "Wireless Mouse",
+        "unit_price": 24.99,
+        "quantity": 1
+      },
+      {
+        "product_id": "prod-c001",
+        "name": "Cotton T-Shirt",
+        "unit_price": 14.99,
+        "quantity": 2
+      }
+    ],
+    "payment_method": "Credit card ending 1234",
+    "status": "paid"
+  }
+]

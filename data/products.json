@@ -1,0 +1,122 @@
+[
+  {
+    "type": "electronics",
+    "product_id": "prod-e001",
+    "name": "Laptop Pro 14",
+    "price": 1299.0,
+    "description": "14 inch laptop, 16GB RAM, 512GB SSD",
+    "stock_quantity": 8,
+    "category": "Computers",
+    "warranty_years": 2
+  },
+  {
+    "type": "electronics",
+    "product_id": "prod-e002",
+    "name": "Wireless Mouse",
+    "price": 24.99,
+    "description": "Ergonomic wireless mouse",
+    "stock_quantity": 39,
+    "category": "Accessories",
+    "warranty_years": 1
+  },
+  {
+    "type": "electronics",
+    "product_id": "prod-e003",
+    "name": "Mechanical Keyboard",
+    "price": 89.5,
+    "description": "Backlit mechanical keyboard",
+    "stock_quantity": 15,
+    "category": "Accessories",
+    "warranty_years": 1
+  },
+  {
+    "type": "electronics",
+    "product_id": "prod-e004",
+    "name": "Noise Cancelling Headphones",
+    "price": 199.99,
+    "description": "Over-ear Bluetooth headphones",
+    "stock_quantity": 12,
+    "category": "Audio",
+    "warranty_years": 2
+  },
+  {
+    "type": "electronics",
+    "product_id": "prod-e005",
+    "name": "Smartphone X",
+    "price": 799.0,
+    "description": "6.1 inch smartphone, 128GB",
+    "stock_quantity": 10,
+    "category": "Phones",
+    "warranty_years": 2
+  },
+  {
+    "type": "electronics",
+    "product_id": "prod-e006",
+    "name": "USB-C Charger",
+    "price": 19.99,
+    "description": "30W fast charger",
+    "stock_quantity": 60,
+    "category": "Accessories",
+    "warranty_years": 1
+  },
+  {
+    "type": "clothing",
+    "product_id": "prod-c001",
+    "name": "Cotton T-Shirt",
+    "price": 14.99,
+    "description": "Plain cotton t-shirt",
+    "stock_quantity": 48,
+    "category": "Tops",
+    "size": "M"
+  },
+  {
+    "type": "clothing",
+    "product_id": "prod-c002",
+    "name": "Denim Jeans",
+    "price": 49.99,
+    "description": "Slim fit blue jeans",
+    "stock_quantity": 30,
+    "category": "Bottoms",
+    "size": "L"
+  },
+  {
+    "type": "clothing",
+    "product_id": "prod-c003",
+    "name": "Wool Sweater",
+    "price": 64.0,
+    "description": "Warm wool sweater",
+    "stock_quantity": 18,
+    "category": "Tops",
+    "size": "S"
+  },
+  {
+    "type": "clothing",
+    "product_id": "prod-c004",
+    "name": "Rain Jacket",
+    "price": 79.9,
+    "description": "Waterproof hooded jacket",
+    "stock_quantity": 14,
+    "category": "Outerwear",
+    "size": "XL"
+  },
+  {
+    "type": "clothing",
+    "product_id": "prod-c005",
+    "name": "Running Shorts",
+    "price": 22.5,
+    "description": "Lightweight running shorts",
+    "stock_quantity": 25,
+    "category": "Bottoms",
+    "size": "M"
+  },
+  {
+    "type": "clothing",
+    "product_id": "prod-c006",
+    "name": "Winter Scarf",
+    "price": 17.0,
+    "description": "Soft knitted scarf",
+    "stock_quantity": 0,
+    "category": "Accessories",
+    "size": "M"
+  }
+]
